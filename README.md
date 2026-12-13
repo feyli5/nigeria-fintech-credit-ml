@@ -1,5 +1,5 @@
 # Nigerian FinTech Loan Approval & Credit Risk Predictor (`scikit-learn`)
-
+### 🔗 (https://nigeria-fintech-credit-ml-br3lajqma6k2xsq8zgdrks.streamlit.app/)
 A supervised machine learning classification project using **`scikit-learn` (Random Forest)** to predict working-capital loan approvals across major Nigerian digital lending platforms (**OPay EaseMoni**, **PalmPay Flexi Cash**, **OKash**, and **FairMoney**) in **Ado**, **Maraba**, and **Ikeja**.
 
 ## Key Results & Insights
